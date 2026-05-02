@@ -35,13 +35,28 @@ pip install -r applications/map_downloader/requirements.txt
 pip install -e .
 ```
 
-## 2. SatNav Core
+## 2. Dataset Release
+
+SatNav-Episodes-v0.1 is available on Kaggle:
+
+```text
+https://www.kaggle.com/datasets/07af1ab653c3d8d0518027b41d05dfa677d6a414131b27c4b024b887d74c6a68
+```
+
+The release contains episode JSON files, train/evaluation splits,
+`scenes_list.yaml`, and dataset documentation. It does not include raw
+OpenStreetMap extracts, satellite imagery, map tiles, or simulator GeoTIFF
+scenes. Use `applications/map_downloader` with `scenes_list.yaml` to reconstruct
+local scene files, then use `applications/trajectory_generation` to generate
+offline trajectory data for training.
+
+## 3. SatNav Core
 
 SatNav is mainly built around `SatNavDataset`, `Env`, `VLNTask`, and `SatSim`. The dataset provides navigation episodes, `Env` connects the task and simulator, and `SatSim` renders RGB observations from GeoTIFF satellite maps.
 
 For more details about the module structure and runtime flow, see [SatNav Architecture Overview](doc/simulator/SATNAV_ARCHITECTURE.md).
 
-## 3. Applications
+## 4. Applications
 
 SatNav includes several utility applications for preparing maps, inspecting the simulator, and generating training trajectories:
 
@@ -51,7 +66,7 @@ SatNav includes several utility applications for preparing maps, inspecting the 
 
 Note: if you want to train or evaluate models with SatNav episodes, you usually need to first prepare GeoTIFF scenes with Map Downloader and then generate offline trajectory data with Trajectory Generation.
 
-## 4. Examples
+## 5. Examples
 
 `examples/` provides two minimal scripts showing how to follow reference paths and navigation waypoints in SatNav:
 
@@ -60,7 +75,7 @@ Note: if you want to train or evaluate models with SatNav episodes, you usually 
 
 For usage details, see [Examples README](examples/README.md).
 
-## 5. Baseline Models
+## 6. Baseline Models
 
 SatNav currently provides two VLN baselines:
 

@@ -1,0 +1,7 @@
+# Map downloader dispatcher configuration.
+#
+# Provider-specific defaults live in:
+# - google_downloader/config.yaml
+# - mapbox_downloader/config.yaml
+
+DEFAULT_PROVIDER: google

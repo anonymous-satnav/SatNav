@@ -75,6 +75,21 @@ bash scripts/quickstart_models.sh
 
 This script prepares the vocabulary, GloVe embeddings, offline trajectory data, and then trains and evaluates both Seq2Seq and CMA. For detailed steps and default output paths, see [Baseline Model Quickstart](doc/models/QUICKSTART.md).
 
+## License
+
+SatNav uses separate licenses for code, documentation, episode metadata, and
+third-party map content.
+
+- Source code is released under the MIT License. See `LICENSE`.
+- Documentation is released under CC BY 4.0 unless otherwise stated.
+- SatNav episode JSON files and related benchmark metadata are released under
+  ODbL-1.0 because they may contain information derived from OpenStreetMap.
+- Google Maps, Mapbox, and other third-party satellite or map imagery are not
+  included in the SatNav-Episodes dataset release and are not sublicensed by
+  the authors.
+
+See `DATA_LICENSE.md` and `NOTICE` for details.
+
 ## Acknowledgements
 
 SatNav is inspired by [VLN-CE](https://github.com/jacobkrantz/VLN-CE) and [Habitat-Lab](https://github.com/facebookresearch/habitat-lab). We sincerely thank these projects and their developers for their contributions to embodied AI and the Vision-and-Language Navigation community.

@@ -12,11 +12,12 @@ with open("requirements.txt", "r", encoding="utf-8") as fh:
 setup(
     name="satnav",
     version="0.1.0",
-    author="SatNav Team",
+    author="Anonymous Authors",
     description="A testing platform for Vision-and-Language Navigation in continuous space",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/yourusername/satnav",
+    url="https://github.com/anonymous-satnav/satnav",
+    license="MIT",
     packages=find_packages(),
     classifiers=[
         "Development Status :: 3 - Alpha",
